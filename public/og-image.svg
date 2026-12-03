@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <title>学生宣材写真撮影会｜2026年12月27日（日）CROSS ONE OFFICE</title>
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <circle cx="1060" cy="110" r="260" fill="#A78BFA" fill-opacity="0.12"/>
+  <circle cx="980" cy="540" r="220" fill="#5B8DEF" fill-opacity="0.12"/>
+  <rect x="64" y="56" width="1072" height="518" rx="28" fill="#FFFFFF" stroke="#E5EAF2" stroke-width="2"/>
+  <rect x="116" y="108" width="216" height="40" rx="20" fill="#EEF4FF" stroke="#D5E3FC"/>
+  <text x="224" y="134" text-anchor="middle" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Inter', sans-serif" font-size="18" font-weight="700">学生限定・事前予約制</text>
+  <g transform="translate(1020, 96)">
+    <rect width="64" height="64" rx="16" fill="#162B4D"/>
+    <rect x="14" y="21" width="36" height="26" rx="6" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M24 21L27 16H37L40 21" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="34" r="7.5" stroke="#5B8DEF" stroke-width="3"/>
+    <circle cx="43.5" cy="27.5" r="2" fill="#A78BFA"/>
+  </g>
+  <text x="116" y="226" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="48" font-weight="700">SNS・ビジコンに使える、</text>
+  <text x="116" y="294" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="48" font-weight="700">あなたらしいプロフィール写真を。</text>
+  <text x="116" y="356" fill="#4B5568" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="24" font-weight="500">学生宣材写真撮影会｜2026年12月27日（日）CROSS ONE OFFICE</text>
+  <g transform="translate(116, 412)">
+    <rect width="210" height="58" rx="29" fill="#162B4D"/>
+    <text x="105" y="37" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="22" font-weight="700">参加費 2,000円</text>
+    <rect x="228" width="186" height="58" rx="29" fill="#F8FAFC" stroke="#E5EAF2" stroke-width="2"/>
+    <text x="321" y="37" text-anchor="middle" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="20" font-weight="700">四ツ谷駅 徒歩2分</text>
+    <rect x="432" width="150" height="58" rx="29" fill="#F8FAFC" stroke="#E5EAF2" stroke-width="2"/>
+    <text x="507" y="37" text-anchor="middle" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="20" font-weight="700">30分枠</text>
+    <rect x="600" width="150" height="58" rx="29" fill="#F8FAFC" stroke="#E5EAF2" stroke-width="2"/>
+    <text x="675" y="37" text-anchor="middle" fill="#162B4D" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="20" font-weight="700">写真3枚納品</text>
+  </g>
+</svg>

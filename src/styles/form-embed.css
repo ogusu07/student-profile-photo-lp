@@ -1,0 +1,199 @@
+/* ApplicationFormSection (#apply) — Safe Google Form Embed & Fallback Card */
+
+.form-embed-shell {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-color: var(--form-embed-bg);
+  border: 1px solid var(--form-embed-border);
+  border-radius: var(--form-embed-radius);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color var(--duration-hover) var(--ease-standard),
+    box-shadow var(--duration-hover) var(--ease-standard);
+}
+
+.form-embed-shell:focus-within {
+  border-color: var(--form-embed-border-focus);
+  box-shadow:
+    0 0 0 3px rgba(91, 141, 239, 0.16),
+    var(--shadow-card);
+}
+
+.form-embed-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem var(--form-embed-padding-mobile);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--form-embed-border);
+}
+
+.form-embed-frame-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background-color: var(--form-embed-bg);
+}
+
+.form-embed-frame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: var(--form-embed-min-height-mobile);
+  border: 0;
+  background-color: var(--form-embed-bg);
+}
+
+.form-embed-frame:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: -2px;
+}
+
+.form-embed-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.875rem var(--form-embed-padding-mobile);
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--form-embed-border);
+}
+
+.form-embed-external-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition:
+    background-color var(--duration-hover) var(--ease-standard),
+    border-color var(--duration-hover) var(--ease-standard),
+    color var(--duration-hover) var(--ease-standard);
+}
+
+.form-embed-external-link:hover {
+  background-color: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-primary-hover);
+}
+
+.form-embed-external-link:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Fallback / Pre-publication Guidance Card */
+.form-fallback-card {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: var(--form-embed-padding-mobile);
+  background-color: var(--form-embed-bg);
+  border: 1px solid var(--form-embed-border);
+  border-radius: var(--form-embed-radius);
+  box-shadow: var(--shadow-card);
+}
+
+.form-fallback-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-accent) 68%, var(--color-lavender) 100%);
+}
+
+.form-fallback-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+  padding: 0.375rem 0.875rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-lavender-soft);
+  border: 1px solid var(--color-lavender-border);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.form-fallback-summary {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+
+.form-fallback-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.form-fallback-actions a,
+.form-fallback-actions button {
+  min-height: 48px;
+}
+
+.form-fallback-card a:focus-visible,
+.form-fallback-card button:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+@media (min-width: 640px) {
+  .form-embed-header,
+  .form-embed-footer {
+    padding-left: var(--form-embed-padding-desktop);
+    padding-right: var(--form-embed-padding-desktop);
+  }
+
+  .form-fallback-card {
+    padding: var(--form-embed-padding-desktop);
+  }
+
+  .form-fallback-summary {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .form-fallback-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .form-embed-frame {
+    min-height: var(--form-embed-min-height-desktop);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form-embed-shell,
+  .form-embed-external-link,
+  .form-fallback-card {
+    transition: none;
+  }
+}

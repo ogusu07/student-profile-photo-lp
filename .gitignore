@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+
+# 内部資料・旧メモ・管理用スクリプトは公開リポジトリへ含めない
+Drive資料/
+flyer-reference/
+引き継ぎメモ.txt
+create-photo-signup-form.js
+.codex/
