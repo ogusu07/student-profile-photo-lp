@@ -159,9 +159,9 @@ export const eventConfig: EventConfig = {
     providerNote: '申込はGoogleフォームで受け付けます',
   },
   contact: {
-    label: '公開前に主催者連絡先を設定予定',
-    href: null,
-    note: '遅刻・欠席や事前相談は、申込後のご案内連絡先よりお問い合わせください。',
+    label: 'お打ち合わせ、ご相談はこちらから！',
+    href: 'https://calendar.app.google/JuLqTruDACfB8pL58',
+    note: '撮影イメージや服装の事前相談・お打ち合わせは、Googleカレンダーよりご希望の日時をご予約ください。',
   },
   images: {
     heroPortraits: [

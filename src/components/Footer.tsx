@@ -34,6 +34,8 @@ export function Footer() {
               {eventConfig.contact.href ? (
                 <a
                   href={eventConfig.contact.href}
+                  target={eventConfig.contact.href.startsWith('http') ? '_blank' : undefined}
+                  rel={eventConfig.contact.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   className="font-semibold text-[#162B4D] underline underline-offset-4 hover:text-[#5B8DEF]"
                 >
                   {eventConfig.contact.label}
