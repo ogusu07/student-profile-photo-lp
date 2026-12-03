@@ -127,12 +127,12 @@ export const eventConfig: EventConfig = {
     estimatedDays: null,
   },
   timeSlots: [
-    { id: 'slot-1', label: '第1回', startTime: '12:15', endTime: '12:45', statusText: '申込フォームで選択' },
-    { id: 'slot-2', label: '第2回', startTime: '12:50', endTime: '13:20', statusText: '申込フォームで選択' },
-    { id: 'slot-3', label: '第3回', startTime: '13:25', endTime: '13:55', statusText: '申込フォームで選択' },
-    { id: 'slot-4', label: '第4回', startTime: '14:00', endTime: '14:30', statusText: '申込フォームで選択' },
-    { id: 'slot-5', label: '第5回', startTime: '14:35', endTime: '15:05', statusText: '申込フォームで選択' },
-    { id: 'slot-6', label: '第6回', startTime: '15:10', endTime: '15:40', statusText: '申込フォームで選択' },
+    { id: 'slot-1', label: '第1回', startTime: '12:15', endTime: '12:45', statusText: '残り5枠（0/5名）' },
+    { id: 'slot-2', label: '第2回', startTime: '12:50', endTime: '13:20', statusText: '残り5枠（0/5名）' },
+    { id: 'slot-3', label: '第3回', startTime: '13:25', endTime: '13:55', statusText: '残り5枠（0/5名）' },
+    { id: 'slot-4', label: '第4回', startTime: '14:00', endTime: '14:30', statusText: '残り4枠（1/5名）' },
+    { id: 'slot-5', label: '第5回', startTime: '14:35', endTime: '15:05', statusText: '残り5枠（0/5名）' },
+    { id: 'slot-6', label: '第6回', startTime: '15:10', endTime: '15:40', statusText: '残り5枠（0/5名）' },
   ],
   venue: {
     name: 'CROSS ONE OFFICE',
