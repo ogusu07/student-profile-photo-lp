@@ -1,4 +1,4 @@
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ArrowRight, ChevronDown, ExternalLink } from 'lucide-react';
 import { eventConfig } from '../data/eventConfig';
 import { siteCopy } from '../data/siteCopy';
 
@@ -106,7 +106,7 @@ export function Hero() {
             </ul>
 
             {/* Primary & Secondary CTAs */}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <a
                 href="#apply"
                 className="btn-primary w-full text-[16px] sm:w-auto sm:px-8"
@@ -114,6 +114,17 @@ export function Hero() {
                 <span>{siteCopy.hero.primaryCta}</span>
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </a>
+              {eventConfig.contact.href && (
+                <a
+                  href={eventConfig.contact.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary w-full text-[15px] sm:w-auto"
+                >
+                  <span>ご相談はこちらから!!</span>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+              )}
               <a href="#overview" className="btn-secondary w-full text-[15px] sm:w-auto">
                 <span>{siteCopy.hero.secondaryCta}</span>
                 <ChevronDown className="h-4 w-4" aria-hidden="true" />

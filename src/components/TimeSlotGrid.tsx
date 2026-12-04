@@ -1,4 +1,4 @@
-import { ArrowRight, Clock } from 'lucide-react';
+import { ArrowRight, Clock, ExternalLink } from 'lucide-react';
 import { eventConfig } from '../data/eventConfig';
 import { siteCopy } from '../data/siteCopy';
 import { RevealOnScroll } from './RevealOnScroll';
@@ -38,7 +38,7 @@ export function TimeSlotGrid() {
             ))}
           </ul>
 
-          <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+          <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <a
               href="#apply"
               className="btn-primary w-full sm:w-auto sm:px-8"
@@ -46,6 +46,17 @@ export function TimeSlotGrid() {
               <span>{siteCopy.slots.cta}</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </a>
+            {eventConfig.contact.href && (
+              <a
+                href={eventConfig.contact.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary w-full text-[15px] sm:w-auto"
+              >
+                <span>ご相談はこちらから!!</span>
+                <ExternalLink className="h-4 w-4" aria-hidden="true" />
+              </a>
+            )}
             <p className="text-[14px] text-[#4B5568]">{eventConfig.form.providerNote}</p>
           </div>
         </RevealOnScroll>

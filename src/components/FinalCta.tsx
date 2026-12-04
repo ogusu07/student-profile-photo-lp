@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ExternalLink } from 'lucide-react';
 import { eventConfig } from '../data/eventConfig';
 import { siteCopy } from '../data/siteCopy';
 import { RevealOnScroll } from './RevealOnScroll';
@@ -30,13 +30,26 @@ export function FinalCta() {
               </p>
 
               <div className="mt-8 flex flex-col items-center justify-center gap-3">
-                <a
-                  href="#apply"
-                  className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-[16px] font-bold text-[#162B4D] shadow-md transition-all hover:bg-[#EEF4FF] active:scale-[0.98] sm:w-auto sm:px-10"
-                >
-                  <span>{siteCopy.finalCta.cta}</span>
-                  <ArrowRight className="h-5 w-5" aria-hidden="true" />
-                </a>
+                <div className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
+                  <a
+                    href="#apply"
+                    className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-[16px] font-bold text-[#162B4D] shadow-md transition-all hover:bg-[#EEF4FF] active:scale-[0.98] sm:w-auto sm:px-10"
+                  >
+                    <span>{siteCopy.finalCta.cta}</span>
+                    <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                  </a>
+                  {eventConfig.contact.href && (
+                    <a
+                      href={eventConfig.contact.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-7 py-3.5 text-[15px] font-bold text-white transition-all hover:bg-white/20 active:scale-[0.98] sm:w-auto"
+                    >
+                      <span>ご相談はこちらから!!</span>
+                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
                 <p className="text-[14px] text-[#C7DAFF]">{eventConfig.form.providerNote}</p>
               </div>
             </div>

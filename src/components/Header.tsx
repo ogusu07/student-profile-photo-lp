@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Camera, Menu, X } from 'lucide-react';
+import { ArrowRight, Camera, ExternalLink, Menu, X } from 'lucide-react';
 import { eventConfig } from '../data/eventConfig';
 import { siteCopy } from '../data/siteCopy';
 
@@ -20,7 +20,7 @@ export function Header() {
         </a>
 
         {/* Desktop navigation */}
-        <nav className="hidden items-center gap-7 md:flex" aria-label="メインナビゲーション">
+        <nav className="hidden items-center gap-5 md:flex" aria-label="メインナビゲーション">
           {siteCopy.nav.links.map((item) => (
             <a
               key={item.href}
@@ -30,13 +30,26 @@ export function Header() {
               {item.label}
             </a>
           ))}
-          <a
-            href="#apply"
-            className="btn-primary !min-h-[44px] !px-5 !py-2.5 text-[14px]"
-          >
-            <span>{siteCopy.nav.ctaDesktop}</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </a>
+          <div className="flex items-center gap-2.5">
+            <a
+              href="#apply"
+              className="btn-primary !min-h-[44px] !px-5 !py-2.5 text-[14px]"
+            >
+              <span>{siteCopy.nav.ctaDesktop}</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            {eventConfig.contact.href && (
+              <a
+                href={eventConfig.contact.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary hidden !min-h-[44px] !px-4 !py-2.5 text-[14px] lg:inline-flex"
+              >
+                <span>ご相談はこちらから!!</span>
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            )}
+          </div>
         </nav>
 
         {/* Mobile actions */}
@@ -79,6 +92,20 @@ export function Header() {
                 </a>
               </li>
             ))}
+            {eventConfig.contact.href && (
+              <li className="pt-2">
+                <a
+                  href={eventConfig.contact.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMenuOpen(false)}
+                  className="btn-secondary !min-h-[44px] w-full text-[14px]"
+                >
+                  <span>ご相談はこちらから!!</span>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+              </li>
+            )}
           </ul>
         </nav>
       )}
