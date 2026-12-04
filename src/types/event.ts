@@ -89,10 +89,15 @@ export interface EventConfig {
 }
 
 export interface UseCaseItem {
-  id: string;
+  id: 'sns' | 'bizcon' | 'speaker' | 'intern' | 'portfolio';
   icon: 'user' | 'presentation' | 'mic' | 'briefcase' | 'idCard';
   title: string;
   description: string;
+  previewImage: string;
+  previewAlt: string;
+  previewCaption: string;
+  recommendedStyle: string;
+  shootingTip: string;
 }
 
 export interface FeatureItem {
