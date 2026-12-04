@@ -42,7 +42,7 @@ export function VenueSection() {
                 ))}
               </ul>
 
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <a
                   href={eventConfig.venue.googleMapsUrl}
                   target="_blank"
@@ -50,6 +50,15 @@ export function VenueSection() {
                   className="btn-primary w-full text-[15px] sm:w-auto"
                 >
                   <span>{siteCopy.venue.googleMapsLabel}</span>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <a
+                  href={eventConfig.venue.officialSiteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary w-full text-[15px] sm:w-auto"
+                >
+                  <span>当日の会場（公式サイト）</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
