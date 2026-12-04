@@ -44,19 +44,10 @@ export function VenueSection() {
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <a
-                  href={eventConfig.venue.officialAccessUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-primary w-full text-[15px] sm:w-auto"
-                >
-                  <span>{siteCopy.venue.officialLinkLabel}</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
                   href={eventConfig.venue.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-secondary w-full text-[15px] sm:w-auto"
+                  className="btn-primary w-full text-[15px] sm:w-auto"
                 >
                   <span>{siteCopy.venue.googleMapsLabel}</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -90,7 +81,7 @@ export function VenueSection() {
                 </div>
               </div>
               <p className="mt-4 text-[14px] text-[#4B5568]">
-                ※ 詳しい道順は「会場への詳しい行き方を見る」よりご確認ください。
+                ※ 詳しい道順は「{siteCopy.venue.googleMapsLabel}」よりご確認ください。
               </p>
             </div>
           </div>

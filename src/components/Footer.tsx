@@ -15,7 +15,10 @@ export function Footer() {
               </div>
               <div className="flex gap-2">
                 <dt className="font-semibold text-[#172033]">会場：</dt>
-                <dd>{eventConfig.venue.name}</dd>
+                <dd>
+                  {eventConfig.venue.name}（麹町サイトビル
+                  {eventConfig.venue.floorConfirmed && eventConfig.venue.floor ? eventConfig.venue.floor : ''}）
+                </dd>
               </div>
               <div className="flex gap-2">
                 <dt className="font-semibold text-[#172033]">主催・撮影：</dt>

@@ -14,7 +14,6 @@ export interface VenueConfig {
   floor: string | null;
   floorConfirmed: boolean;
   accessRoutes: string[];
-  officialAccessUrl: string;
   officialSiteUrl: string;
   googleMapsUrl: string;
 }

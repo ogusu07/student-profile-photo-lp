@@ -29,7 +29,7 @@ export function OverviewGrid() {
     {
       label: '会場',
       value: eventConfig.venue.name,
-      sub: '四ツ谷駅徒歩2分 / 麹町駅徒歩4分',
+      sub: '麹町サイトビル3階（四ツ谷駅徒歩2分）',
       icon: MapPin,
       featured: false,
     },

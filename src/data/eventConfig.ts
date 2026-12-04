@@ -138,16 +138,15 @@ export const eventConfig: EventConfig = {
     name: 'CROSS ONE OFFICE',
     postalCode: '〒102-0083',
     addressBase: '東京都千代田区麹町6丁目2-1 麹町サイトビル',
-    floor: null,
-    floorConfirmed: false,
+    floor: '3階',
+    floorConfirmed: true,
     accessRoutes: [
       'JR・東京メトロ四ツ谷駅「麹町口」から徒歩2分',
       '東京メトロ有楽町線 麹町駅から徒歩4分',
     ],
-    officialAccessUrl: 'https://crossoneoffice.com/access',
     officialSiteUrl: 'https://crossoneoffice.com/',
     googleMapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=CROSS+ONE+OFFICE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E9%BA%B9%E7%94%BA6%E4%B8%81%E7%9B%AE2-1',
+      'https://www.google.com/maps/search/?api=1&query=CROSS+ONE+OFFICE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E9%BA%B9%E7%94%BA6%E4%B8%81%E7%9B%AE2-1+%E9%BA%B9%E7%94%BA%E3%82%B5%E3%82%A4%E3%83%88%E3%83%93%E3%83%AB',
   },
   form: {
     url: FORM_URL,
