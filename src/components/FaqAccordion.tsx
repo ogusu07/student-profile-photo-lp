@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, ExternalLink } from 'lucide-react';
 import { siteCopy } from '../data/siteCopy';
 import { RevealOnScroll } from './RevealOnScroll';
 
@@ -64,12 +64,25 @@ export function FaqAccordion() {
                       hidden={!isOpen}
                       className="border-t border-[#E5EAF2] bg-[#FAFBFD] px-5 py-4 sm:px-6"
                     >
-                      <p className="flex items-start gap-3 text-[15px] leading-[1.75] text-[#172033]">
+                      <div className="flex items-start gap-3 text-[15px] leading-[1.75] text-[#172033]">
                         <span className="mt-0.5 text-[15px] font-bold text-[#A78BFA]" aria-hidden="true">
                           A.
                         </span>
-                        <span>{item.answer}</span>
-                      </p>
+                        <div className="space-y-3">
+                          <p>{item.answer}</p>
+                          {item.linkHref && item.linkLabel && (
+                            <a
+                              href={item.linkHref}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn-secondary !min-h-[42px] !px-4 !py-2 text-[14px]"
+                            >
+                              <span>{item.linkLabel}</span>
+                              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                            </a>
+                          )}
+                        </div>
+                      </div>
                     </div>
                   </div>
                 );

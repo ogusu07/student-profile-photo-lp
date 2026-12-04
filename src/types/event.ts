@@ -117,6 +117,8 @@ export interface FaqItem {
   id: string;
   question: string;
   answer: string;
+  linkLabel?: string;
+  linkHref?: string;
 }
 
 export interface ApplicationFormCopy {

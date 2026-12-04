@@ -236,6 +236,14 @@ export const siteCopy = {
         answer:
           '申込時に「SNS掲載・商談等での提示に同意」「商談等での非公開提示のみ同意」「どちらも同意しない」の3択から選べます。同意なく公開掲載することはありません。',
       },
+      {
+        id: 'faq-9',
+        question: '12/27以外の日や場所で撮影したいのですが、可能ですか？',
+        answer:
+          'はい。別日・別場所での撮影も承っています。15分の事前相談に「要件：別日での撮影希望」とご記入のうえ、ご登録をお願いいたします。',
+        linkLabel: '15分の事前相談はこちらから予約する',
+        linkHref: 'https://calendar.app.google/JuLqTruDACfB8pL58',
+      },
     ] satisfies FaqItem[],
   },
   finalCta: {
