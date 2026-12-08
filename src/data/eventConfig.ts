@@ -113,9 +113,9 @@ export const eventConfig: EventConfig = {
     currency: 'JPY',
     display: '2,000円',
     taxNote: null,
-    paymentMethods: 'PayPay前払い、または当日現金',
+    paymentMethods: '当日現金支払い',
     paymentRecommendation:
-      'スムーズな受付のためPayPay前払いを推奨します。当日現金でお支払いの場合は、お釣りが出ないようご協力をお願いします。',
+      '受付をスムーズに進めるため、できるだけお釣りが出ないようご協力をお願いします。',
   },
   delivery: {
     photoCount: 3,
